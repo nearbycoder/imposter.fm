@@ -1,5 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { Coffee } from "lucide-react";
 import { AudioPlayer } from "#/components/AudioPlayer";
 import { EpisodeCard } from "#/components/EpisodeCard";
 import { PocketCastsLogo } from "#/components/icons/PocketCastsLogo";
@@ -208,6 +209,17 @@ function HomePage() {
 					>
 						contact@imposter.fm
 					</a>
+					<div className="mt-8">
+						<a
+							href="https://buymeacoffee.com/nearbycoder"
+							target="_blank"
+							rel="noreferrer"
+							className="inline-flex items-center gap-2 font-mono text-xs text-white/40 uppercase tracking-widest hover:text-[#22c55e] transition-colors"
+						>
+							<Coffee size={14} aria-hidden="true" />
+							Buy me a coffee
+						</a>
+					</div>
 				</div>
 			</section>
 		</div>
