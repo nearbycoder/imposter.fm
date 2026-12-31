@@ -13,6 +13,7 @@ import type { TRPCRouter } from "#/integrations/trpc/router";
 import GlobalCommandMenu from "../components/GlobalCommandMenu";
 import Header from "../components/Header";
 import { MiniPlayer } from "../components/MiniPlayer";
+import { VisitCounter } from "../components/VisitCounter";
 import { PersistentPlayerProvider } from "../integrations/player/persistent-player";
 import PostHogProvider from "../integrations/posthog/provider";
 import TanStackQueryDevtools from "../integrations/tanstack-query/devtools";
@@ -87,6 +88,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 		<html lang="en">
 			<head>
 				<HeadContent />
+				<VisitCounter />
 				<script
 					defer
 					data-domain="imposter.fm"
